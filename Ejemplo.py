@@ -1,5 +1,7 @@
 print("Hola, mundo!")
 
+#Esto es cine
+
 def hola_mundo():
     print("¡Hola, mundo!")
 
